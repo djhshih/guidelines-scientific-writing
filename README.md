@@ -60,7 +60,9 @@ are uncommon for scientific writing.
 
 ## Article structure
 
-Paragraphs Scientific writing usually has the following sections: abstract, introduction,
+Beyond paragraphs, sections are used in scientific writing to organize the
+information in a easily findable way.
+Scientific writing usually has the following sections: abstract, introduction,
 methods, results, discussion, and conclusion. The abstract summarizes each
 section of the article in a paragraph or a templated format, as required by the
 publisher. The introduction provides brief background for the reader to
