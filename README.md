@@ -26,10 +26,12 @@ Writing is difficult and time-consuming, so you should begin by writing sections
 
 It can daunting staring at a blank screen when you first begin to write, so the first stage of writing should just consist of jotting down notes in bullet points. Focus on putting words down, and don't worry about clarity, concision, coherence, or even cohesion at this stage. Keeping your initial draft in bullet points makes it easy for you to re-organize the bullet points and improve coherence. Deleting bullet points to improve concision. Clarity and cohesion will come later as your writing takes form, after you figured out the key ideas that you want to communicate from among the bullet points that you wrote down.
 
-## Writing style and cosmetics
+## Writing style and techniques
 
-- cosmetics and style: colloquial lingo, tense, passive vs. active
-- some jargons are necessary: chromosome, chromatid, chromatin, DNA, nucleic acids, contig
+Workshops on effective writing typically focus on writing style and techniques. While style and techniques can enhance reader comprehension and interest, these should come after you've structured paragraphs and article well, ideally after writing your first rough draft. In general, formal writing avoids colloquial phrases, contractions (e.g. don't, won't, writer's, etc.). Methods are often written in passive voice, and active voice often uses fewer words and journals generally encourage authors to use the active voice. However, passive voice can sometimes be clearer when it helps organize the information from old to new. In terms of techniques, watch out for dangling participles and verbs because these can reduce the clarity of your writing. You should look up the correct uses of punctuations in formal writing, including commas, periods, and semicolons. Furthermore, the use of em dashes can give your writing an AI-generated vibe.
+
+Writing guides will often advise you to avoid the use of jargons, but jargons in science are key to communicating specific ideas with precision. If your word choices are not precise, it can interfere with clarity. For example, chromosome, chromatid, chromatin, DNA, nucleic acids, and contig are all related ideas, and some of them can be used interchangeably in some circumstances. The reason why these different words are used in science is not because of flaire or for the writer to show up their vocabulary; rather, it is to communicate different aspects of the idea of genetic material in biology. Importantly, abbreviations help make your writing more concise, but overdoing abbrevbiations and using uncommon abbreviations can make your writing difficult to read.
+
 
 - AI assistance
 - detection of AI-generated writing
