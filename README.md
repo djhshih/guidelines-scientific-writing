@@ -24,8 +24,9 @@ Writing is difficult and time-consuming, so you should begin by writing sections
 
 ## Overcoming writer's block
 
-- how to start; bullet points, jot notes; write whatever comes to your mind; bullet points allow you to re-organize concepts easily
+It can daunting staring at a blank screen when you first begin to write, so the first stage of writing should just consist of jotting down notes in bullet points. Focus on putting words down, and don't worry about clarity, concision, coherence, or even cohesion at this stage. Keeping your initial draft in bullet points makes it easy for you to re-organize the bullet points and improve coherence. Deleting bullet points to improve concision. Clarity and cohesion will come later as your writing takes form, after you figured out the key ideas that you want to communicate from among the bullet points that you wrote down.
 
+## Writing style and cosmetics
 
 - cosmetics and style: colloquial lingo, tense, passive vs. active
 - some jargons are necessary: chromosome, chromatid, chromatin, DNA, nucleic acids, contig
