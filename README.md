@@ -14,8 +14,11 @@ In scientific or formal writing, organizing your key ideas into paragraph is cri
 
 Paragraphs can function differently in other pieces of writing, such as a novel, a newspaper article, or a internet blog. Paragraphs in novels serve mainly to introduce breaks. Newspaper articles and internet blogs are often written in very short paragraphs, and LLM written paragraphs often follow this tendency [fix]. These types of paragraphs are uncommon for scientific writing.
 
+## Article structure
 
-- article structure: abstract, introduction (objective), methods, results, discussion, and conclusion
+Scientific writing usually have the following sections: abstract, introduction, methods, results, discussion, and conclusion. The abstract summarizes each section of the article in a paragraph or a templated format, as required by the publisher. The introduction provides brief background for the reader to understand and appreciate the results in the article. Often, it introduces the knowledge gap being filled by the results of this study. The introduction should also clearly state the main objectives or hypotheses of the study, as well as the overall methodological approach. Sometimes, the introduction may summarize the key results in a sentence or two. In computer science, the introduction also summarizes related works and clarify the novelty of this study. The methods provide enough instructions for the reader to reproduce your work entirely. The results section report the results objective with minimum interpretation, except to briefly justify the next experiment, which is again, to help the reader anticipate the results that you'll present next [fix]. Deeper interpretation of the results are typically reserved for the discussion section, in which you'll also relate your results to those of other studies, and help the reader appreciate the importance and implications of your results. The conclusion simply summarize the key ideas and often provides some guidance on potential future directions for this study.
+
+
 
 - writing order
 
