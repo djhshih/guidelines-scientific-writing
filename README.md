@@ -32,9 +32,10 @@ Workshops on effective writing typically focus on writing style and techniques. 
 
 Writing guides will often advise you to avoid the use of jargons, but jargons in science are key to communicating specific ideas with precision. If your word choices are not precise, it can interfere with clarity. For example, chromosome, chromatid, chromatin, DNA, nucleic acids, and contig are all related ideas, and some of them can be used interchangeably in some circumstances. The reason why these different words are used in science is not because of flaire or for the writer to show up their vocabulary; rather, it is to communicate different aspects of the idea of genetic material in biology. Importantly, abbreviations help make your writing more concise, but overdoing abbrevbiations and using idiosyncratic abbreviations can make your writing difficult to read. If you writing to a layperson or a general scientific audience, avoid the use of discipline-specific abbreviations.
 
+## Use of GenAI
 
-- AI assistance
-- detection of AI-generated writing
-- perception of AI-generated writing: generic, slop, etc.
-- write first draft yourself (at least the notes): provides LLM with context; misled by template; convergence to the mean
-- AI-generated writing is good enough for formal business documentation, reference letter for something you don't know (not going to be great letter)
+Large language models (LLMs) have become go-to tools for writing, but there are many pitfalls in using LLMs for your writing. LLMs generally write in the style of text on the internet, and it overuses certain sentence constructions such as "not this but that", which can irritate some readers. While you can certainly prompt LLMs to write in more formal scientific styles, the resulting LLM-generated text is usually generic and vague, even if the language is perfectly written. Due to the common misuse of LLMs in fabricating results, LLM-generated writings are frequently associated with poor attention to detail, data fabrication, and slop [fix]. Early AI detectors have difficulty distinguishing between LLM-generated text and human-generated text. While this distinction can sometimes be difficult, the risks of data fabrication when authors rely on LLMs for writing are very real [fix]. LLM-generated ideas also converge to the mean [fix].
+
+Given these pitfalls, you should use GenAI tools cautiously and as late in the writing process as possible, such as for checking for spelling, grammar, and typos that conventional tools don't pick up. Always write the frist draft yourself, at least the notes, which provide the necessary context for your writing. Starting with an AI-generated template can cause you to be misled down the wrong path, costing you more time than if you had written the first draft yourself.
+
+LLM-generated writing can be good enough for some circumstances. These may include formal business documents, and perhaps reference letter for someone you don't know very well. In these low-risk situations, LLM-generated text is likely acceptable, and of course, you are responsible for ensuring that every sentence is correct.
