@@ -1,0 +1,16 @@
+# Scientific writing
+
+- how to start; bullet points, jot notes; write whatever comes to your mind
+- coherence
+- paragraph structure; one key point per paragraph
+- article structure: abstract, introduction, methods, results, discussion, and conclusion
+- cohesion
+- writing order
+- objective
+- style: colloquial lingo, tense, passive vs. active
+- AI assistance
+- detection of AI-generated writing
+- perception of AI-generated writing: generic, slop, etc.
+- write first draft yourself (at least the notes): provides LLM with context; misled by template; convergence to the mean
+- AI-generated writing is good enough for formal business documentation, reference letter for something you don't know (not going to be great letter)
+
