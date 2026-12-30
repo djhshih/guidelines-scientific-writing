@@ -192,4 +192,4 @@ Above all, develop your writing skills through practice, and resist the temptati
 Overreliance on LLM for writing has led to the underdevelopment of writing skills among scientific trainees,
 and with along with it, underdevelopment of critical thinking skills and presentation skills.
 The ability to communicate ideas in a clear, concise, coherent, and cohesive manner
-is a critical skill to develop in science, and this skill is transferrable to many other careers.
+is a critical skill to develop in the sciences, as well as many careers in other disciplines.
