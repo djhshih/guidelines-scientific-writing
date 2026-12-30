@@ -2,6 +2,7 @@
 
 ## Abstract
 
+Effective scientific writing depends on four core qualities—clarity, concision, coherence, and cohesion—with clarity taking precedence whenever trade-offs arise. This guide outlines practical strategies for structuring manuscripts, drafting efficiently, refining style, and integrating generative AI responsibly. It reviews standard section functions (abstract, introduction, methods, results, discussion, and conclusion), paragraph-level organization anchored by topic sentences, and a non-linear drafting workflow that prioritizes figures, tables, and familiar sections before introductions, abstracts, and titles. To overcome writer's block, authors are advised to begin with rearrangeable bulleted notes before addressing stylistic polish, formal conventions, grammatical pitfalls, and disciplined use of scientific terminology and abbreviations. Finally, the guide cautions against early or over-reliant use of large language models, noting risks of vagueness, homogenization, and fabrication, and recommends confining generative AI to late-stage proofreading in high-stakes scientific work.
 
 ## Introduction
 
