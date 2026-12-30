@@ -177,3 +177,19 @@ include formal business documents, and perhaps a reference letter for someone
 you don't know very well. In these low-risk situations, LLM-generated text is
 likely acceptable, and of course, you are responsible for ensuring that every
 sentence is correct.
+
+## Conclusion
+
+Writing well takes time and practice, so don't start writing a major piece of
+text last minute. Get started early but thinking about what you want to write
+during idle times instead of scrolling on your phone. Jot notes down over
+the course of weeks as you think about your ideas.
+To see the writing process in action, look through the commit history of this guideline, 
+and see how bullet points were written down, re-organized, formed into paragraphs, 
+and how the language is polished.
+
+Above all, develop your writing skills through practice, and resist the temptation to use LLMs to generate writing for you.
+Overreliance on LLM for writing has led to the underdevelopment of writing skills among scientific trainees,
+and with along with it, underdevelopment of critical thinking skills and presentation skills.
+The ability to communicate ideas in a clear, concise, coherent, and cohesive manner
+is a critical skill to develop in science, and this skill is transferrable to many other careers.
